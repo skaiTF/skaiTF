@@ -2,8 +2,6 @@
 
 Software engineer from Portugal, interested in all things tech.
 
-I started programming by accident in 2021 while building my first project, [skyhud](https://github.com/skaiTF/skyhud), and haven't stopped since. I recently graduated from [ISEP](https://www.isep.ipp.pt/) with a degree in Telecommunications and Informatics Engineering. These days I spend most of my time on personal projects and learning new things.
-
 [![Website](https://img.shields.io/badge/skaitf.com-fe769c?style=flat-square&logo=googlechrome&logoColor=white)](https://skaitf.com)
 [![Email](https://img.shields.io/badge/me@skaitf.com-fe769c?style=flat-square&logo=maildotru&logoColor=white)](mailto:me@skaitf.com)
 
